@@ -12,6 +12,7 @@ import ConsumerDashboard from './components/Consumer/Dashboard';
 import OffersList from './components/Consumer/OffersList';
 import Cart from './components/Consumer/Cart';
 import MerchantDashboard from './components/Merchant/Dashboard';
+import DonationPage from './components/Pages/DonationPage';
 
 // Composant pour protéger les routes
 const ProtectedRoute: React.FC<{ children: React.ReactNode; role?: 'consumer' | 'merchant' }> = ({ 
@@ -71,6 +72,7 @@ function App() {
               <Route path="/history" element={<HistoryPage />} />
               <Route path="/login" element={<LoginForm />} />
               <Route path="/register" element={<RegisterForm />} />
+              <Route path="/donation" element={<DonationPage />} />
               
               {/* Redirection dashboard */}
               <Route path="/dashboard" element={<DashboardRedirect />} />

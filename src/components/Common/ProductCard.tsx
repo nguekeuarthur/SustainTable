@@ -138,10 +138,10 @@ const ProductCard: React.FC<ProductCardProps> = ({ product, onAddToCart }) => {
         <div className="flex justify-between items-center">
           <div className="flex items-center space-x-2">
             <span className="text-lg font-bold text-gray-900">
-              {product.discountedPrice.toFixed(2)}€
+              {product.discountedPrice.toFixed(2)} CHF
             </span>
             <span className="text-sm text-gray-500 line-through">
-              {product.originalPrice.toFixed(2)}€
+              {product.originalPrice.toFixed(2)} CHF
             </span>
           </div>
           

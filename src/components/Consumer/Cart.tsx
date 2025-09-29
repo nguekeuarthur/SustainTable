@@ -146,7 +146,7 @@ const Cart: React.FC = () => {
                     {item.product.name} x{item.quantity}
                   </span>
                   <span className="font-medium">
-                    {(item.product.discountedPrice * item.quantity).toFixed(2)}€
+                    {(item.product.discountedPrice * item.quantity).toFixed(2)} CHF
                   </span>
                 </div>
               ))}
@@ -155,7 +155,7 @@ const Cart: React.FC = () => {
             <div className="border-t pt-4 mb-6">
               <div className="flex justify-between items-center text-lg font-semibold">
                 <span>Total</span>
-                <span className="text-primary-600">{getTotalPrice().toFixed(2)}€</span>
+                <span className="text-primary-600">{getTotalPrice().toFixed(2)} CHF</span>
               </div>
             </div>
 

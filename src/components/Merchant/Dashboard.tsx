@@ -54,7 +54,7 @@ const MerchantDashboard: React.FC = () => {
             <DollarSign className="h-8 w-8" />
             <div>
               <p className="text-secondary-100 text-sm">Ventes totales</p>
-              <p className="text-2xl font-bold">{stats.totalSales.toFixed(2)}€</p>
+              <p className="text-2xl font-bold">{stats.totalSales.toFixed(2)} CHF</p>
             </div>
           </div>
         </div>
@@ -139,7 +139,7 @@ const MerchantDashboard: React.FC = () => {
                   <p className="text-sm text-gray-600">{order.items} article{order.items > 1 ? 's' : ''}</p>
                 </div>
                 <div className="text-right">
-                  <p className="font-medium text-gray-900">{order.total.toFixed(2)}€</p>
+                  <p className="font-medium text-gray-900">{order.total.toFixed(2)} CHF</p>
                   <span className={`text-xs px-2 py-1 rounded-full ${
                     order.status === 'completed' 
                       ? 'bg-green-100 text-green-800'
@@ -173,7 +173,7 @@ const MerchantDashboard: React.FC = () => {
                   <p className="text-sm text-gray-600">{product.sold} vendus</p>
                 </div>
                 <div className="text-right">
-                  <p className="font-medium text-gray-900">{product.revenue.toFixed(2)}€</p>
+                  <p className="font-medium text-gray-900">{product.revenue.toFixed(2)} CHF</p>
                   <p className="text-sm text-gray-600">de revenus</p>
                 </div>
               </div>

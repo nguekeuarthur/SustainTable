@@ -32,6 +32,9 @@ const Header: React.FC = () => {
                 <Link to="/history" className="text-gray-600 hover:text-gray-900 transition-colors">
                   Notre Histoire
                 </Link>
+                <Link to="/donation" className="text-primary-600 hover:text-primary-700 font-medium transition-colors">
+                  Faire un don
+                </Link>
               </>
             )}
             
